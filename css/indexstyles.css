@@ -1,0 +1,37 @@
+.index-section {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: calc(100% - 64px);
+    min-height: calc(100vh - 242px);
+    padding: 152px 32px 32px 32px;
+}
+
+.single-ev-card {
+    background: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+    padding: 24px;
+    text-align: center;
+    max-width: 800px; 
+    border: 2px solid #ccc;
+}
+
+.single-ev-card img {
+    width: 800px;
+    height: auto;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.why-card {
+    max-width: 800px;
+    width: 800px;
+    margin-top: 30px;
+    padding: 24px;
+    background: white;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    border-radius: 16px;
+}
